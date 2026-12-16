@@ -23,3 +23,15 @@ pip install -r requirements.txt
 python3 -m src.scraper
 python3 -m src.cleaner
 ```
+
+## Interactive Dashboard
+
+An interactive Streamlit and Plotly dashboard (`streamlit_app.py`) reads cleaned weather observations (`cleaned_weather`) and country-level aggregates (`country_weather_summary`) from `db/weather_capstone.db`. Users can filter by country, weather condition, temperature tier, and wind speed range, toggle between `°F` and `°C`, view KPI metrics and filtered records, and explore three interactive Plotly visualizations.
+
+![Global Weather Scraping Capstone Dashboard](assets/dashboard.png)
+
+### Running the Dashboard
+
+```bash
+streamlit run streamlit_app.py
+```
